@@ -1,0 +1,11 @@
+<div class="main-container">
+    <mat-card>
+        <mat-list>
+            @for (department of $departments | async; track department.id) {
+                <mat-list-item (click)="goToDepartment(department.id)">
+                    {{department?.name}}
+                </mat-list-item>
+            }
+        </mat-list>
+    </mat-card>
+</div>

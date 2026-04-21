@@ -1,0 +1,69 @@
+.add-employee-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.add-employee-row mat-form-field {
+  flex: 1;
+  width: auto; /* override component default */
+}
+
+.add-employee-row button[mat-mini-fab] {
+  margin-left: 8px;
+}
+
+mat-form-field {
+    width: calc(100% - 40px);
+}
+
+.hours {
+    min-height: 200px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hours-input {
+    max-width: 75px;
+    margin-left: 15px;
+    text-align: center;
+}
+
+/* ... existing styling ... */
+
+.total-cell {
+    text-align: center;
+}
+
+/* ... existing styling ... */
+
+table {
+    border-collapse: collapse; /* Ensures borders merge nicely */
+    width: 100%; /* Makes table take up the full card width */
+}
+
+th {
+    border-bottom: 1px solid black;
+
+    /* Styling to create space between columns */
+    &:not(:first-child) { 
+        padding-left: 15px;
+    }
+}
+
+td {
+    text-align: center;
+    padding: 10px 0px;
+}
+
+tr td {
+    border-bottom: 1pt solid #C1C1C1; /* Adds light gray divider between rows */
+}
+
+.submit {
+    width: 75px;
+    margin-left: auto;
+    margin-top: 15px;
+}
