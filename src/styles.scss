@@ -40,7 +40,19 @@ body {
 
 .main-container {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     height: calc(100% - 64px);
+    padding-top: 24px;
+}
+
+.mat-mdc-tab-body-content {
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+
+.mat-mdc-tab-body,
+.mat-mdc-tab-body-wrapper {
+    height: auto !important;
+    flex-grow: 0 !important;
 }
