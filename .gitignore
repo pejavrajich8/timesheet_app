@@ -32,6 +32,8 @@ yarn-error.log
 # Miscellaneous
 /.angular/cache
 .sass-cache/
+**/*.css.map
+src/**/*.css
 /connect.lock
 /coverage
 /libpeerconnection.log

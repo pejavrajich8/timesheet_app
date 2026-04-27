@@ -1,0 +1,18 @@
+{
+  "name": "HR Timesheet",
+  "short_name": "Timesheet",
+  "description": "HR timesheet management application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3f51b5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/manifest-icon-512.maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
