@@ -1,0 +1,93 @@
+[debug] [2026-04-27T15:45:21.430Z] ----------------------------------------------------------------------
+[debug] [2026-04-27T15:45:21.432Z] Command:       /opt/homebrew/Cellar/node/25.4.0/bin/node /opt/homebrew/bin/firebase deploy --debug
+[debug] [2026-04-27T15:45:21.432Z] CLI Version:   15.15.0
+[debug] [2026-04-27T15:45:21.432Z] Platform:      darwin
+[debug] [2026-04-27T15:45:21.432Z] Node Version:  v25.4.0
+[debug] [2026-04-27T15:45:21.432Z] Time:          Mon Apr 27 2026 09:45:21 GMT-0600 (Mountain Daylight Time)
+[debug] [2026-04-27T15:45:21.432Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-27T15:45:22.042Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-27T15:45:22.042Z] > authorizing via signed-in user (peja.vrajich7626@stu.mtec.edu)
+[debug] [2026-04-27T15:45:22.042Z] [iam] checking project timesheet-app-b76e8 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-04-27T15:45:22.043Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:22.043Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:22.043Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/timesheet-app-b76e8:testIamPermissions [none]
+[debug] [2026-04-27T15:45:22.043Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/timesheet-app-b76e8:testIamPermissions  x-goog-user-project=timesheet-app-b76e8
+[debug] [2026-04-27T15:45:22.043Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/timesheet-app-b76e8:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-04-27T15:45:22.451Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/timesheet-app-b76e8:testIamPermissions 200
+[debug] [2026-04-27T15:45:22.451Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/timesheet-app-b76e8:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-04-27T15:45:22.452Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:22.452Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:22.453Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/timesheet-app-b76e8 [none]
+[debug] [2026-04-27T15:45:22.776Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/timesheet-app-b76e8 200
+[debug] [2026-04-27T15:45:22.776Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/timesheet-app-b76e8 {"projectId":"timesheet-app-b76e8","projectNumber":"149373804661","displayName":"peja-timesheet-app","name":"projects/timesheet-app-b76e8","resources":{"hostingSite":"timesheet-app-b76e8"},"state":"ACTIVE","etag":"1_41939049-fd0a-4253-86ca-7e433c1ed911"}
+[info] 
+[info] === Deploying to 'timesheet-app-b76e8'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-04-27T15:45:22.780Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:22.780Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:22.780Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions [none]
+[debug] [2026-04-27T15:45:22.780Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-04-27T15:45:23.951Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions 200
+[debug] [2026-04-27T15:45:23.952Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions {"name":"projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[timesheet-app-b76e8]: beginning deploy... 
+[info] i  hosting[timesheet-app-b76e8]: found 9 files in dist/hr-timesheet/browser 
+[debug] [2026-04-27T15:45:23.967Z] [hosting] uploading with 200 concurrency
+[debug] [2026-04-27T15:45:23.970Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:23.970Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:23.971Z] [hosting] hash cache [ZGlzdC9oci10aW1lc2hlZXQvYnJvd3Nlcg] stored for 9 files
+[debug] [2026-04-27T15:45:23.971Z] [hosting][hash queue][FINAL] {"max":1,"min":0,"avg":0,"active":0,"complete":9,"success":9,"errored":0,"retried":0,"total":9,"elapsed":2}
+[debug] [2026-04-27T15:45:23.971Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6:populateFiles [none]
+[debug] [2026-04-27T15:45:23.971Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6:populateFiles {"files":{"/styles-PJC2LL5O.css":"dc6243936986f560de2b5edadb271d597e99d6cd15d1773a559c877ffa580a73","/service-worker.js":"e568351d6b836b65b7d4c185a904bd841e26ed9ad1f0eade325c33caac845645","/manifest.json":"c7c59c09280f046350f15f870e541b959ee945df6b6945151c0023ec56b5d0f3","/main-242VDHSF.js":"48f2710a01fce1dd3e2f49fea6978a0e9b32a4ef744e72f991a6760c94b6d2e5","/index.html":"2045833053ac121d3568e5b7861065fa91a693debb7eebcf87c61befe6ad6c04","/favicon.ico":"006bf6beeef1e9c7926f2185701668183959d6c02959b86a521d13fea16fed31","/icons/manifest-icon-512.maskable.png":"c87345e00ff3dab711af5a50ea9ce2a2bf7701f33084121b80b6b2474cdebc96","/icons/manifest-icon-192.maskable.png":"05b7e0671bf543ca609a2c757d180e0e39d0ab39ad44cc932b80392905098c4f","/icons/apple-icon-180.png":"26a51f51e581854d8085db53e9aad86d92a9a0c5643e1ba5038051d10cb30aff"}}
+[debug] [2026-04-27T15:45:24.392Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6:populateFiles 200
+[debug] [2026-04-27T15:45:24.392Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6:populateFiles {"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6/files"}
+[debug] [2026-04-27T15:45:24.393Z] [hosting][populate queue][FINAL] {"max":423,"min":423,"avg":423,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":423}
+[debug] [2026-04-27T15:45:24.393Z] [hosting] uploads queued: 0
+[debug] [2026-04-27T15:45:24.393Z] [hosting][upload queue][FINAL] {"max":0,"min":9999999999,"avg":0,"active":0,"complete":0,"success":0,"errored":0,"retried":0,"total":0,"elapsed":1777304724393}
+[info] i  hosting: upload complete 
+[info] ✔  hosting[timesheet-app-b76e8]: file upload complete 
+[debug] [2026-04-27T15:45:24.394Z] [hosting] deploy completed after 439ms
+[debug] [2026-04-27T15:45:24.394Z] [
+  {
+    "config": {
+      "public": "dist/hr-timesheet/browser",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "timesheet-app-b76e8"
+    },
+    "version": "projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6"
+  }
+]
+[info] i  hosting[timesheet-app-b76e8]: finalizing version... 
+[debug] [2026-04-27T15:45:24.397Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:24.397Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:24.398Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6 updateMask=status%2Cconfig
+[debug] [2026-04-27T15:45:24.398Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6 {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2026-04-27T15:45:24.927Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6 200
+[debug] [2026-04-27T15:45:24.928Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6 {"name":"projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-27T15:45:23.364606Z","createUser":{"email":"peja.vrajich7626@stu.mtec.edu"},"finalizeTime":"2026-04-27T15:45:24.858599Z","finalizeUser":{"email":"peja.vrajich7626@stu.mtec.edu"}}
+[debug] [2026-04-27T15:45:24.928Z] [hosting] finalized version for timesheet-app-b76e8:[object Object]
+[info] ✔  hosting[timesheet-app-b76e8]: version finalized 
+[info] i  hosting[timesheet-app-b76e8]: releasing new version... 
+[debug] [2026-04-27T15:45:24.928Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:24.929Z] Checked if tokens are valid: true, expires at: 1777307666875
+[debug] [2026-04-27T15:45:24.929Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/channels/live/releases versionName=projects%2F149373804661%2Fsites%2Ftimesheet-app-b76e8%2Fversions%2Faa25c117e85fdab6
+[debug] [2026-04-27T15:45:24.929Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/channels/live/releases {}
+[debug] [2026-04-27T15:45:25.489Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/channels/live/releases 200
+[debug] [2026-04-27T15:45:25.490Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/timesheet-app-b76e8/channels/live/releases {"name":"projects/149373804661/sites/timesheet-app-b76e8/channels/live/releases/1777304724708000","version":{"name":"projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-27T15:45:23.364606Z","createUser":{"email":"peja.vrajich7626@stu.mtec.edu","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLnPVvSyKZ95DHEz1djmNvLm4ETQB2LZaDJjwc0gs1rFPoilQ=mo"},"finalizeTime":"2026-04-27T15:45:24.858599Z","finalizeUser":{"email":"peja.vrajich7626@stu.mtec.edu","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLnPVvSyKZ95DHEz1djmNvLm4ETQB2LZaDJjwc0gs1rFPoilQ=mo"}},"type":"DEPLOY","releaseTime":"2026-04-27T15:45:24.708Z","releaseUser":{"email":"peja.vrajich7626@stu.mtec.edu","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLnPVvSyKZ95DHEz1djmNvLm4ETQB2LZaDJjwc0gs1rFPoilQ=mo"}}
+[debug] [2026-04-27T15:45:25.490Z] [hosting] release: {"name":"projects/149373804661/sites/timesheet-app-b76e8/channels/live/releases/1777304724708000","version":{"name":"projects/149373804661/sites/timesheet-app-b76e8/versions/aa25c117e85fdab6","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-27T15:45:23.364606Z","createUser":{"email":"peja.vrajich7626@stu.mtec.edu","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLnPVvSyKZ95DHEz1djmNvLm4ETQB2LZaDJjwc0gs1rFPoilQ=mo"},"finalizeTime":"2026-04-27T15:45:24.858599Z","finalizeUser":{"email":"peja.vrajich7626@stu.mtec.edu","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLnPVvSyKZ95DHEz1djmNvLm4ETQB2LZaDJjwc0gs1rFPoilQ=mo"}},"type":"DEPLOY","releaseTime":"2026-04-27T15:45:24.708Z","releaseUser":{"email":"peja.vrajich7626@stu.mtec.edu","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLnPVvSyKZ95DHEz1djmNvLm4ETQB2LZaDJjwc0gs1rFPoilQ=mo"}}
+[info] ✔  hosting[timesheet-app-b76e8]: release complete 
+[info] 
+[info] ✔  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/timesheet-app-b76e8/overview
+[info] Hosting URL: https://timesheet-app-b76e8.web.app
